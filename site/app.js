@@ -1,7 +1,7 @@
 (function () {
   'use strict';
-  const { CATS, classify, mask } = window.TSHP;
-  const KEY = 'tshp.v1', CACHE = 'tshp.cache.v1';
+  const { CATS, SERIES, classify, series, dateOf, mask } = window.TSHP;
+  const KEY = 'tshp.v1', CACHE = 'tshp.cache.v1', LAST = 'tshp.last';
   const $ = id => document.getElementById(id);
   const catOf = id => CATS.find(c => c.id === id) || CATS[CATS.length - 1];
   const isId = s => /^[\w-]{11}$/.test(s);
@@ -10,7 +10,7 @@
 
   // user: { videoId: { n: 筆記, d: 看完, c: 手動主題, t: 標題, u: 更新時間 } }
   let user = read(KEY, {});
-  let videos = [], ch = 'all', cur = null, history = [], filter = 'all';
+  let videos = [], ch = 'all', cur = null, history = [], filter = 'all', ser = '';
   let player, playerReady = false, playing = false, muted = false, powered = true;
 
   const rec = id => (Object.prototype.hasOwnProperty.call(user, id) ? user[id] : {});
@@ -27,8 +27,8 @@
 
   /* ---------- 影片清單 ---------- */
   function setVideos(list) {
-    videos = list.filter(v => isId(v.id)).map(v => ({ ...v, cat: classify(v.title, v.playlists) }));
-    if (!cur || !videos.some(v => v.id === cur.id)) cur = videos[0] || null;
+    videos = list.filter(v => isId(v.id)).map(v => ({ ...v, cat: classify(v.title, v.playlists), ser: series(v.title), date: v.date || dateOf(v.title) }));
+    if (!cur || !videos.some(v => v.id === cur.id)) cur = videos.find(v => v.id === read(LAST, '')) || videos[0] || null; // 回到上次看的影片
     else cur = videos.find(v => v.id === cur.id);
     renderAll();
     $('lead').textContent = `${videos.length} 支影片，選一個主題就轉台，影片直接在電視裡看。`;
@@ -104,7 +104,7 @@
   function select(v, autoplay, remember = true) {
     if (!v) return;
     if (remember && cur && cur.id !== v.id) history.push(cur.id);
-    cur = v;
+    cur = v; write(LAST, v.id);
     if (autoplay) play(); else if (playing) stop();
     renderNow(); renderNote(); markCurrent();
   }
@@ -174,6 +174,7 @@
       const r = rec(v.id);
       if (filter === 'todo' && r.d) return false;
       if (filter === 'noted' && !(r.n || '').trim()) return false;
+      if (ser && v.ser !== ser) return false;
       return !q || (v.title + ' ' + (r.n || '')).toLowerCase().includes(q);
     });
     const c = catOf(ch);
@@ -186,7 +187,7 @@
       const no = document.createElement('b'); no.textContent = CATS.indexOf(cat) + 1;
       const s = document.createElement('span'), m = document.createElement('small');
       s.textContent = v.title;
-      m.textContent = [cat.name, v.date, v.duration && fmt(v.duration), r.d && '已看完', (r.n || '').trim() && '有筆記'].filter(Boolean).join('・');
+      m.textContent = [cat.name, v.ser, v.date, v.duration && fmt(v.duration), r.d && '已看完', (r.n || '').trim() && '有筆記'].filter(Boolean).join('・');
       s.append(m); b.append(no, s);
       b.onclick = () => { select(v, true); document.querySelector('.tv').scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
       return b;
@@ -251,6 +252,8 @@
   };
   $('q').oninput = renderCards;
   document.querySelectorAll('[data-f]').forEach(b => { b.onclick = () => { filter = b.dataset.f; document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); renderCards(); }; });
+  $('ser').append(...SERIES.map(x => new Option(x[0])));
+  $('ser').onchange = e => { ser = e.target.value; renderCards(); };
   let digits = '', dt;
   document.addEventListener('keydown', e => {
     if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;

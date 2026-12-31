@@ -23,7 +23,7 @@ header{padding-top:20px!important;padding-bottom:16px!important}
 .osd{position:absolute;inset:4% 4% auto;display:flex;justify-content:space-between;color:var(--led);font-size:24px}
 .now{position:absolute;left:4%;right:4%;bottom:6%;z-index:1;display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-shadow:3px 3px 0 var(--ink)}
 .now strong{font-weight:400;font-size:48px;line-height:1.1}
-#osdTitle{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#osdTitle{background:#0d0a24d9;padding:2px 8px;margin-left:-8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .now .btn{text-shadow:none}
 .tvfoot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:22px}
 .tvfoot i{width:150px;height:14px;flex:none;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,#0000 3px 10px)}
