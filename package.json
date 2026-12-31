@@ -1,1 +1,1 @@
-{ "private": true, "type": "module", "scripts": { "test": "node scripts/test.mjs", "fetch": "node scripts/fetch-videos.mjs" }, "dependencies": { "playwright-core": "^1.55.0" } }
+{ "private": true, "type": "module", "scripts": { "test": "node scripts/test.mjs && node scripts/stamp.mjs --check", "stamp": "node scripts/stamp.mjs", "fetch": "node scripts/fetch-videos.mjs" }, "dependencies": { "playwright-core": "^1.55.0" } }

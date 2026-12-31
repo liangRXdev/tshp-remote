@@ -298,5 +298,20 @@
   const clock = () => { const d = new Date(); $('osdTime').textContent = pad(d.getHours()) + ':' + pad(d.getMinutes()); };
   clock(); setInterval(clock, 5000);
 
+  /* ---------- 版本更新 ---------- */
+  // 加到主畫面後沒有重新整理鍵，所以開啟或切回時自動檢查；閒置時直接更新，播放或打字中只提示
+  async function checkVersion() {
+    try {
+      const { v } = await fetch('version.json', { cache: 'no-store' }).then(r => r.json());
+      if (!v || v === document.documentElement.dataset.v) return;
+      const tried = sessionStorage.getItem('tshp.reload') === v; // 同一版只自動重載一次，避免無限重載
+      if (!tried && !playing && document.activeElement !== $('note')) { sessionStorage.setItem('tshp.reload', v); location.reload(); }
+      else $('update').hidden = false;
+    } catch { /* 離線時略過 */ }
+  }
+  $('update').onclick = () => location.reload();
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) checkVersion(); });
+  checkVersion();
+
   renderChannels(); load();
 })();
