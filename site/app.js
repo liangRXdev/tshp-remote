@@ -86,12 +86,12 @@
   });
   ytReady.catch(() => {});
 
-  function showIdle() { playing = false; $('idle').hidden = false; $('led').classList.remove('on'); renderNow(); }
+  function showIdle() { playing = false; $('idle').hidden = false; $('playing').hidden = true; $('led').classList.remove('on'); renderNow(); }
   function play(at) {
     if (!cur) return;
     if (!playerReady) { status('播放器尚未就緒'); return; }
     power(true);
-    playing = true; $('idle').hidden = true; $('led').classList.add('on');
+    playing = true; $('idle').hidden = true; $('playing').textContent = cur.title; $('playing').hidden = false; $('led').classList.add('on');
     player.loadVideoById({ videoId: cur.id, startSeconds: at || 0 });
     if (muted) player.mute();
     status('載入中');
