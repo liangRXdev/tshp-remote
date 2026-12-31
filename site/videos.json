@@ -1,0 +1,805 @@
+{
+ "updated": "2026-12-31T14:16:53.978Z",
+ "videos": [
+  {
+   "id": "VmLzxqySaVI",
+   "title": "Chronic kidney disease｜Breaking Kidney! 你還腎什麼｜2026年藥物治療學線上課程 20261208"
+  },
+  {
+   "id": "IeJj9zwcEsQ",
+   "title": "Diabetes Mellitus｜戒掉生活的甜言蜜語，讓身體重回穩定節奏｜2026年藥物治療學線上課程 20261110"
+  },
+  {
+   "id": "MUMf6ZWckYg",
+   "title": "Peripheral artery disease｜血管「堵」氣，走路嘆氣｜2026年藥物治療學線上課程 20261013"
+  },
+  {
+   "id": "UMtSNKrgKgY",
+   "title": "CBME 的最新進展｜A01・2026 TSHP 年會"
+  },
+  {
+   "id": "NOJ_CVRckKo",
+   "title": "The Nuts and Bolts of Septic Shock in 2026｜敗血性休克處置重點｜2026 TSHP 重症藥學秋季會 01"
+  },
+  {
+   "id": "HKcxmWsg8-o",
+   "title": "Optimizing PADIS Bundle Care｜加護病房案例與指引更新｜2026 TSHP 重症藥學秋季會 02"
+  },
+  {
+   "id": "g4NaqpiGRTY",
+   "title": "守腎有成：腎移植病人全方位藥事照護｜C01・2026 TSHP 年會"
+  },
+  {
+   "id": "h1UF4_ewp00",
+   "title": "The Latest Treatment Paradigm for PSMA+ mCRPC｜E04・2026 TSHP 年會"
+  },
+  {
+   "id": "ZnOTV1z5G68",
+   "title": "HR+/HER2− 轉移性乳癌｜PI3K／AKT 標靶治療｜E05・2026 TSHP 年會"
+  },
+  {
+   "id": "HDQtn-iwsMg",
+   "title": "About Tyrvaya Nasal Spray-Explore a Different Path to Treating Dry Eye Disease｜E06・2026 TSHP 年會"
+  },
+  {
+   "id": "7z7DA91j570",
+   "title": "Are you bold enough to challenge the limitations of PsA treatment?｜L03・2026 TSHP 年會"
+  },
+  {
+   "id": "-pKWxiH-goo",
+   "title": "T.E.D. x AI 1: Productivity 下班前完成更多事：AI工具在臨床、教學與研究的實戰應用｜G03・2026 TSHP 年會"
+  },
+  {
+   "id": "ZaidK3yY6nQ",
+   "title": "T.E.D. TALK 2: Passion 如何在忙碌的醫療環境中保持熱情｜G02・2026 TSHP 年會"
+  },
+  {
+   "id": "Q_FELEAKnTc",
+   "title": "T.E.D. TALK 1: Purpose 我的藥師之路：那些改變我的選擇｜G01・2026 TSHP 年會"
+  },
+  {
+   "id": "vEEm62ZoAkI",
+   "title": "About Tyrvaya Nasal Spray-Explore a Different Path to Treating Dry Eye Disease｜E06・2026 TSHP 年會"
+  },
+  {
+   "id": "rh8Qlk-ATnU",
+   "title": "HR+/HER2− 轉移性乳癌｜PI3K／AKT 標靶治療｜E05・2026 TSHP 年會"
+  },
+  {
+   "id": "oEZSh2y6HTE",
+   "title": "The Latest Treatment Paradigm for PSMA+ mCRPC｜E04・2026 TSHP 年會"
+  },
+  {
+   "id": "kRvWaJf22YQ",
+   "title": "臺灣早期 HER2 陽性乳癌照護｜治療選擇與可近性｜E02・2026 TSHP 年會"
+  },
+  {
+   "id": "0CW_Z_qR3sc",
+   "title": "慢性自發性蕁麻疹的口服新療法｜抗組織胺控制不佳｜E01・2026 TSHP 年會"
+  },
+  {
+   "id": "Q3q41PcgsZs",
+   "title": "AI賦能精進藥事作業｜D05・2026 TSHP 年會"
+  },
+  {
+   "id": "8oVUnke1bFU",
+   "title": "智働賦能藥事革新：從臨床痛點到智慧亮點的創新實踐｜D04・2026 TSHP 年會"
+  },
+  {
+   "id": "LBHG_rM4pUI",
+   "title": "運用生成式AI提升臨床藥事照護品質｜D03・2026 TSHP 年會"
+  },
+  {
+   "id": "kSau6tkK_Xs",
+   "title": "AI與人機協作的智慧藥事之未來｜D02・2026 TSHP 年會"
+  },
+  {
+   "id": "YJ75Sccybg0",
+   "title": "AI時代臨床藥學的創新實務：生成式AI驅動的藥師職能轉型與質變｜D01・2026 TSHP 年會"
+  },
+  {
+   "id": "8HiDTWpf8Jo",
+   "title": "一位臨床藥師串聯病人、團隊與證據的跨領域實踐｜C06・2026 TSHP 年會"
+  },
+  {
+   "id": "P9LaZOijYAQ",
+   "title": "銀髮樂齡：高齡整合藥事照護經驗分享｜C05・2026 TSHP 年會"
+  },
+  {
+   "id": "to9id0cm5xw",
+   "title": "化繁為準：利用數位工具建立可複製的癌症藥事照護模式｜C04・2026 TSHP 年會"
+  },
+  {
+   "id": "d5Jpuv9UmVg",
+   "title": "超越專科界線的住院照護：整合病房藥師參與全人醫療的關鍵角色｜C03・2026 TSHP 年會"
+  },
+  {
+   "id": "UQaroQ_w9W0",
+   "title": "從專業到影響力：醫院藥師的多元發展之路｜B06・2026 TSHP 年會"
+  },
+  {
+   "id": "FtuQ5RaZghA",
+   "title": "跨領域學習：藥學的多重潛能者｜B05・2026 TSHP 年會"
+  },
+  {
+   "id": "YVW-eh7yr4Q",
+   "title": "藥事照護給付發展與職涯同行：社區藥師的多樣貌｜B04・2026 TSHP 年會"
+  },
+  {
+   "id": "oKuHamQ-eRo",
+   "title": "藥事作業輔助人力之應用與指引｜B02・2026 TSHP 年會"
+  },
+  {
+   "id": "QDTlHkXDPpQ",
+   "title": "建構藥品供應韌性之政策方向與推動策略｜B01・2026 TSHP 年會"
+  },
+  {
+   "id": "iGKJiC6j-XA",
+   "title": "臨床教師的心理素質：師培的新面向｜A06・2026 TSHP 年會"
+  },
+  {
+   "id": "hlUGlyVEY2o",
+   "title": "從Feedback到Coaching：臨床藥學教育的回饋與成長｜A05・2026 TSHP 年會"
+  },
+  {
+   "id": "yQOV4eipcBQ",
+   "title": "鋪平道路：醫院進階實習＆通科住院藥師訓練｜A04・2026 TSHP 年會"
+  },
+  {
+   "id": "2KRyKP3jr-4",
+   "title": "專科認證(2)：重症加護專科認證｜A03・2026 TSHP 年會"
+  },
+  {
+   "id": "8iybG6lcGIU",
+   "title": "專科認證(1)：癌症專科認證｜A02・2026 TSHP 年會"
+  },
+  {
+   "id": "CAk0NGZraS4",
+   "title": "藥品供應韌性與實務推動｜03・2026 TSHP 年會"
+  },
+  {
+   "id": "8G-UzX3RJLo",
+   "title": "Hospital Pharmacy in a Transforming World: From Workforce to System Impact｜02・2026 TSHP 年會"
+  },
+  {
+   "id": "iQXTfAl3VoU",
+   "title": "臨床小秘訣ep4 周邊動脈疾病"
+  },
+  {
+   "id": "skcW5KZXKCE",
+   "title": "115重症藥學秋季會03"
+  },
+  {
+   "id": "CnQ-JpwetB4",
+   "title": "臨床小秘訣ep3 慢性冠心症"
+  },
+  {
+   "id": "s6vJYTZpTu8",
+   "title": "臨床小秘訣ep2 高血壓"
+  },
+  {
+   "id": "QLsPB3cXbX0",
+   "title": "2026年藥物治療學線上課程 20260908剪輯版"
+  },
+  {
+   "id": "S5Z0boAwCA4",
+   "title": "臨床小秘訣ep1 膽固醇"
+  },
+  {
+   "id": "qc2Embsa66g",
+   "title": "臨床小秘訣ep1 膽固醇"
+  },
+  {
+   "id": "PZOstjYYz64",
+   "title": "Hypertension & hypertensive crisis | 高血壓與高血壓急症之用藥管理｜從新版指引、心血管風險到臨床選藥| 2026年藥物治療學線上課程 20260811"
+  },
+  {
+   "id": "O2ZtZjyVE20",
+   "title": "2026年藥物治療學線上課程 20260714"
+  },
+  {
+   "id": "kmp99T9VLDI",
+   "title": "臨床試驗藥品智能化管理經驗分享｜B04・2025 TSHP 年會"
+  },
+  {
+   "id": "NGxQ_A4771s",
+   "title": "Pre-ESRD 門診實戰：AI 打造永續的藥事照護｜B03・2025 TSHP 年會"
+  },
+  {
+   "id": "2OfvhyEOvtY",
+   "title": "永續與創新鏈結醫院藥師的未來｜B01・2025 TSHP 年會"
+  },
+  {
+   "id": "oSLYzyZrH3o",
+   "title": "2025「第八屆台灣教學醫院藥事作業實踐巴塞爾聲明微電影創意競賽」得獎名單及影片欣賞 第一名【不是只有配藥】 英文版"
+  },
+  {
+   "id": "0Jdme05EbOw",
+   "title": "FIP TV TSHP FULL VERSION 30th AUGUST 25 PRORES CLEAN Steven Bakewell"
+  },
+  {
+   "id": "uOMO8wPa5RI",
+   "title": "A103 Clinical Impact and Antimicrobial Stewardship Considerations of RECARBRIO in Managing Resistant"
+  },
+  {
+   "id": "rpfM7_QRH2g",
+   "title": "Tolvaptan在多囊腎治療的應用簡介｜A101・2025 TSHP 年會"
+  },
+  {
+   "id": "q9OTmhkfMDg",
+   "title": "利用模擬臨床試驗探討新藥效果與再利用｜E04・2025 TSHP 年會"
+  },
+  {
+   "id": "nrN2Sae_wEo",
+   "title": "Step in Early with Secukinumab for Patients with HS and ERA｜A202・2025 TSHP 年會"
+  },
+  {
+   "id": "jLtCy4GVGX8",
+   "title": "藥師在中風病人照護的價值與挑戰｜C05・2025 TSHP 年會"
+  },
+  {
+   "id": "b4j5h6JIFYE",
+   "title": "時時刻刻到長長久久：HIV 臨床藥事照護｜C06・2025 TSHP 年會"
+  },
+  {
+   "id": "Vp9usW3Y4Rs",
+   "title": "從盲點到亮點：AI藥物辨識機如何超越人工辨識｜C03・2025 TSHP 年會"
+  },
+  {
+   "id": "Px5yoODIspk",
+   "title": "從接受知識到建立信心：藥事服務如何改善化療照護｜C01・2025 TSHP 年會"
+  },
+  {
+   "id": "FtvevTBPVUY",
+   "title": "從臨床觀察到學術發表：醫院高品質研究的實戰指南｜E05・2025 TSHP 年會"
+  },
+  {
+   "id": "2xYV2YNFPG8",
+   "title": "重症病人的營養藥事照護｜A102・2025 TSHP 年會"
+  },
+  {
+   "id": "mwW1Z5pWboU",
+   "title": "臺灣臨床藥學會2025年度學術研討會"
+  },
+  {
+   "id": "1qBJJ7eh_h8",
+   "title": "DOAC衛教影片"
+  },
+  {
+   "id": "H3EphmXsVZg",
+   "title": "2025「第八屆台灣教學醫院藥事作業實踐巴塞爾聲明微電影創意競賽」得獎名單及影片欣賞-潛力獎【藥心守護，那一劑無聲的溫暖】 中國醫藥大學附設醫院"
+  },
+  {
+   "id": "fb-ponQ3zJM",
+   "title": "2025「第八屆台灣教學醫院藥事作業實踐巴塞爾聲明微電影創意競賽」得獎名單及影片欣賞-潛力獎【404藥師未尋】 天主教耕莘醫療財團法人耕莘醫院安康院區"
+  },
+  {
+   "id": "W_22CJQoag0",
+   "title": "2025「第八屆台灣教學醫院藥事作業實踐巴塞爾聲明微電影創意競賽」得獎名單及影片欣賞-第一名【不是只有配藥】 佛教慈濟醫療財團法人台北慈濟醫院"
+  },
+  {
+   "id": "f3mYmz6LY_0",
+   "title": "無菌製劑專科藥師訪談會｜2025.07.22"
+  },
+  {
+   "id": "Uv6O6tCr9UA",
+   "title": "老人專科藥師訪談會｜2025.07.08"
+  },
+  {
+   "id": "n2lZmT987to",
+   "title": "ANCA 相關血管炎合併急性呼吸窘迫症候群｜臨床藥事案例分享會｜2025.06.26"
+  },
+  {
+   "id": "R0pCOuExVUM",
+   "title": "實證醫學-觀察性研究｜2025 TSHP 重症照護系列課程｜2025.05.27"
+  },
+  {
+   "id": "RTWJhqxsTSY",
+   "title": "實證醫學-systemic review and randomized control trial｜2025 TSHP 重症照護系列課程｜2025.05.13"
+  },
+  {
+   "id": "AEVgtPwDgBg",
+   "title": "Asthma & COPD AE + Pulmonary hypertension｜2025 TSHP 重症照護系列課程｜2025.05.06"
+  },
+  {
+   "id": "q5wE2QNJx2U",
+   "title": "Acute pancreatitis/GI fistula, post-OP ileus, nausea and vomiting｜2025 TSHP 重症照護系列課程｜2025.04.29"
+  },
+  {
+   "id": "LDXnd9Z-iLk",
+   "title": "Acute liver failure management in the ICU｜2025 TSHP 重症照護系列課程｜2025.04.15"
+  },
+  {
+   "id": "8J3Mm2UTTq0",
+   "title": "兒童重症結核與用藥安全｜臨床藥事案例分享會｜2025.03.27"
+  },
+  {
+   "id": "Merp9Przd0Y",
+   "title": "Electrolyte disorder｜2025 TSHP 重症照護系列課程｜2025.04.08"
+  },
+  {
+   "id": "RjlpduC57-o",
+   "title": "Acute kidney injury and acid-base｜2025 TSHP 重症照護系列課程｜2025.03.25"
+  },
+  {
+   "id": "tyJ02-am_0w",
+   "title": "Febrile neutropenia｜2025 TSHP 重症照護系列課程｜2025.03.18"
+  },
+  {
+   "id": "2uJxVc2KWm4",
+   "title": "Pneumonia｜2025 TSHP 重症照護系列課程｜2025.03.11"
+  },
+  {
+   "id": "X0gpFJpJKw8",
+   "title": "Virus infection (Influenza, COVID19, CMV)｜2025 TSHP 重症照護系列課程｜2025.03.04"
+  },
+  {
+   "id": "fPpL_Cu776o",
+   "title": "Fungal infection in ICU｜2025 TSHP 重症照護系列課程｜2025.02.25"
+  },
+  {
+   "id": "YKktyi4c0No",
+   "title": "Catheter related infection/Infective endocarditis｜2025 TSHP 重症照護系列課程｜2025.02.18"
+  },
+  {
+   "id": "JLILmmFB5dg",
+   "title": "Urinary tract infection/Skin and soft tissue infection｜2025 TSHP 重症照護系列課程｜2025.02.11"
+  },
+  {
+   "id": "ZmISQ7Yxmro",
+   "title": "CNS infection｜2025 TSHP 重症照護系列課程｜2025.01.21"
+  },
+  {
+   "id": "DOa4xQhgX68",
+   "title": "Intra-abdominal infection｜2025 TSHP 重症照護系列課程｜2025.01.14"
+  },
+  {
+   "id": "5tsUO8eQuyI",
+   "title": "DKA, HHS & sugar control in critical care｜2025 TSHP 重症照護系列課程｜2025.01.07"
+  },
+  {
+   "id": "hcWPcdIWYcM",
+   "title": "肝膿瘍合併感染與接種量效應｜臨床藥事案例分享會｜2024.12.26"
+  },
+  {
+   "id": "RV4I5JvT4fI",
+   "title": "Post-cardiac arrest care｜2024 TSHP 重症照護系列課程｜2024.12.10"
+  },
+  {
+   "id": "RTzOzdKfxvw",
+   "title": "GI bleeding and stress ulcer prophylaxis in critical care｜2024 TSHP 重症照護系列課程｜2024.12.17"
+  },
+  {
+   "id": "_lda683qLUg",
+   "title": "Acute aortic syndrome｜2024 TSHP 重症照護系列課程｜2024.11.26"
+  },
+  {
+   "id": "vTqhLW_MqRw",
+   "title": "Valvular heart disease｜2024 TSHP 重症照護系列課程｜2024.11.12"
+  },
+  {
+   "id": "17VwjSQyN70",
+   "title": "腹部偏頭痛與跨專業疼痛照護｜臨床藥事案例分享會｜2024.09.26"
+  },
+  {
+   "id": "SCHWHwDQi5o",
+   "title": "抗藥性細菌引起的醫療照護相關腦室炎｜臨床藥事案例分享會｜2024.06.27"
+  },
+  {
+   "id": "_hHa56dMl9U",
+   "title": "潛力獎 屏東榮民總醫院 藥快速更藥安全，病安的守門員"
+  },
+  {
+   "id": "VVpTO7fQR6w",
+   "title": "潛力獎 長庚醫療財團法人林口長庚紀念醫院 從藥庫到藥局 藥師的全程品質守護"
+  },
+  {
+   "id": "WlvEyYUHZT4",
+   "title": "潛力獎 臺北市立聯合醫院仁愛院區 MIT台灣智造 極智安全中藥調劑"
+  },
+  {
+   "id": "5pgvbL5U-Fs",
+   "title": "佳作 怡仁醫院 改變的步伐"
+  },
+  {
+   "id": "oMUw5GMP1Bs",
+   "title": "佳作 台大雲林分院 18公里的藥愛叮嚀"
+  },
+  {
+   "id": "c0CnL1Cfm_M",
+   "title": "3rd Prize The Pharmacist mission eng ver1 by St. Martin De Porres Hospital"
+  },
+  {
+   "id": "1WVdiODnTQo",
+   "title": "第三名 天主教聖馬爾定醫院 The Pharmacists Mission 藥師的使命"
+  },
+  {
+   "id": "9LCHXS-Mj6g",
+   "title": "Arrhythmia｜2024 TSHP 重症照護系列課程｜2024.10.22"
+  },
+  {
+   "id": "-X6FW3ksWLo",
+   "title": "Pulmonary embolism｜2024 TSHP 重症照護系列課程｜2024.10.08"
+  },
+  {
+   "id": "7LYWsH7yWoA",
+   "title": "Post acute care of heart failure｜2024 TSHP 重症照護系列課程｜2024.09.24"
+  },
+  {
+   "id": "qG1zH79ZS7A",
+   "title": "Acute heart failure｜2024 TSHP 重症照護系列課程｜2024.09.10"
+  },
+  {
+   "id": "x-ibDiSMLzY",
+   "title": "Acute coronary syndrome｜2024 TSHP 重症照護系列課程｜2024.08.27"
+  },
+  {
+   "id": "otSgNJsJdts",
+   "title": "20240814「心腎無間」藥學論壇系列課程 心腎共病的治療策略及指引更新+心腎共病的臨床照護實務經驗分享-以慢性腎臟病合併高血壓為例+平壓治腎-高血壓腎臟病藥事照護 臨床實務分享"
+  },
+  {
+   "id": "dRYqjx7WgcI",
+   "title": "Acute spinal cord injury + Guillain-Barre syndrome and Myasthenic crisis｜2024 TSHP 重症照護課程｜2024.08.13"
+  },
+  {
+   "id": "kCQXwFwtjRU",
+   "title": "Status epilepticus｜2024 TSHP 重症照護系列課程｜2024.07.23"
+  },
+  {
+   "id": "IRRlKon8III",
+   "title": "Traumatic brain injury｜2024 TSHP 重症照護系列課程｜2024.07.09"
+  },
+  {
+   "id": "kBp57QRWhhg",
+   "title": "Subarachnoid hemorrhage｜2024 TSHP 重症照護系列課程｜2024.06.25"
+  },
+  {
+   "id": "ja-eNTPpQs8",
+   "title": "20240612「心腎無間」藥學論壇系列課程 心腎共病的藥物治療進展與突破+ 心腎共病的臨床照護實務經驗分享-以慢性腎藏病合併心衰竭為例+同心腎利-心腎症候群藥物風險評估與治療策略"
+  },
+  {
+   "id": "iNcLGfIuO-4",
+   "title": "Intracerebral hemorrhage｜2024 TSHP 重症照護系列課程｜2024.06.11"
+  },
+  {
+   "id": "GmAHx9HZsn4",
+   "title": "20240507抗凝血門診藥事照護系列課程 抗凝血劑衛教內容與技巧+藥師抗凝血門診執行現況分享"
+  },
+  {
+   "id": "mrzFnf5r3V4",
+   "title": "20240423 抗凝血門診藥事照護系列課程 抗凝血劑於瓣膜性心臟疾病的臨床應用與案例分享+侵入術式前後抗凝血劑的使用評估"
+  },
+  {
+   "id": "d4HcWmLYIpA",
+   "title": "20240409 抗凝血門診藥事照護系列課程 注射型與口服型抗凝血劑於靜脈栓塞的臨床應用與案例分享"
+  },
+  {
+   "id": "9UsvKaYFeIw",
+   "title": "Ischemic stroke｜2024 TSHP 重症照護系列課程｜2024.05.28"
+  },
+  {
+   "id": "L1j04eBfrRM",
+   "title": "流感相關肺麴菌感染與抗黴菌用藥監測｜臨床藥事案例分享會｜2024.03.28"
+  },
+  {
+   "id": "R9sH7jKTyfg",
+   "title": "20240319 抗凝血門診藥事照護系列課程 DOACs於心房顫動的臨床應用與案例分享"
+  },
+  {
+   "id": "RYrf6P8hzzU",
+   "title": "20240305 抗凝血門診藥事照護系列課程 Warfarin於心房顫動的臨床應用與案例分享"
+  },
+  {
+   "id": "il9SIOPdfYo",
+   "title": "肺炎與多重慢性病用藥評估案例｜臨床藥事案例分享會｜2023.12.28"
+  },
+  {
+   "id": "RDqFzFG_104",
+   "title": "20231226 Pain agitation delirium management in critical care 重症照護系列課程"
+  },
+  {
+   "id": "foBW8JrilZg",
+   "title": "20231212 aminoglycoside 療劑監測系列課程"
+  },
+  {
+   "id": "iP96hp8JiCE",
+   "title": "20231128 Acute respiratory distress syndrome 重症照護系列課程"
+  },
+  {
+   "id": "JQT8_WTustE",
+   "title": "20231114 phenytoin&valproic acid 療劑監測討論會"
+  },
+  {
+   "id": "A2ObIyFSRYc",
+   "title": "20231031 Nutrition support in critical care 重症照護系列課程"
+  },
+  {
+   "id": "UnqNRoTjpYw",
+   "title": "20231017 voriconazole & posaconazole 療劑監測討論會"
+  },
+  {
+   "id": "EBZlmwUpm_E",
+   "title": "1st Prize Let's Be More Efficient by Kaohsiung Veterans General Hospital"
+  },
+  {
+   "id": "zejtClzvFlw",
+   "title": "2nd Prize Coming Home by Taitung MacKay Memorial Hospital"
+  },
+  {
+   "id": "Vlpyw6itvsw",
+   "title": "3rd Prize The Key of The Hope by China Medical University Hospital"
+  },
+  {
+   "id": "d-MP7GNAX3I",
+   "title": "第一名 高雄榮總就是藥更有效率  中文版"
+  },
+  {
+   "id": "RnMibLkl5BA",
+   "title": "第二名  台東馬偕  返鄉 Coming Home   中文版"
+  },
+  {
+   "id": "uDDvuxXft_o",
+   "title": "第三名  中國附醫  希望之鑰  中文版"
+  },
+  {
+   "id": "Pv1Nr3pJZiA",
+   "title": "佳作  怡仁醫院 化療要藥安全  中文版"
+  },
+  {
+   "id": "FmFTPHt6b2g",
+   "title": "潛力獎  三軍總醫院 守護化療調劑的點點滴滴  中文版"
+  },
+  {
+   "id": "pdQrSIKVM24",
+   "title": "潛力獎  臺北市立聯合醫院陽明院區 藥師守護 告別廢棄物  中文版"
+  },
+  {
+   "id": "Abjxu2cV1FI",
+   "title": "藥師抗黴菌治療課程 Lesson 4 侯信安醫師"
+  },
+  {
+   "id": "tEfPUTZTtMQ",
+   "title": "藥師抗黴菌治療課程 Lesson 6 滕傑林醫師"
+  },
+  {
+   "id": "peI7v4z5SVc",
+   "title": "藥師抗黴菌治療課程 Lesson 5 李禎祥醫師"
+  },
+  {
+   "id": "_DC578ZYuMI",
+   "title": "藥師抗黴菌治療課程 Lesson 3 姜紹青藥師"
+  },
+  {
+   "id": "wvKp9hv_Alk",
+   "title": "藥師抗黴菌治療課程 Lesson 2 林淑文藥師"
+  },
+  {
+   "id": "IiFWDmrXMWI",
+   "title": "藥師抗黴菌治療課程 Lesson 1 楊家瑞醫師"
+  },
+  {
+   "id": "7kn22QeYSFg",
+   "title": "A03 Refining the role of pegfilgrastim for prevention of chemotherapy induced neutropenia_曾若涵"
+  },
+  {
+   "id": "b9slEdyEEd4",
+   "title": "A02您不可不知的生物相似藥_姜紹青"
+  },
+  {
+   "id": "MR4LeiK_-Gw",
+   "title": "A01 生物相似藥選用之考量_康盈盈"
+  },
+  {
+   "id": "ogmDgBiU3Jo",
+   "title": "E06 與主編對話   為什麼你的論文被臺灣臨床藥學雜誌拒絕？_施睿琥"
+  },
+  {
+   "id": "Ih7H93AIfAE",
+   "title": "E05 優秀論文   從臨床到研究，從研究到臨床：建立藥事照護和研究的連結_林星羽"
+  },
+  {
+   "id": "W858jZleeEI",
+   "title": "E04 優秀機構  如何讓新進藥師也能發表論文？ 張凱程"
+  },
+  {
+   "id": "uiEa9P8LRjM",
+   "title": "C06 精準管理 靜脈輸液用藥安全_施雅分"
+  },
+  {
+   "id": "uXiqXHxEwIE",
+   "title": "C05 透過智慧型裝置提升用藥順從性與建立病人自我監測_陳惠玉"
+  },
+  {
+   "id": "nZ0-lzckOlk",
+   "title": "C03 首癌衛教藥事服務 AI Can Help_康盈盈"
+  },
+  {
+   "id": "ZsDmUOLrAX4",
+   "title": "C02 整合性心臟移植藥事服務門診分享_吳家瑋"
+  },
+  {
+   "id": "lv_UUmH9A8o",
+   "title": "C01 智慧用藥評估儀表板之應用與成果_劉兆鴻"
+  },
+  {
+   "id": "eYc56oNz-oA",
+   "title": "B05 醫院藥師以自媒體推廣衛教資訊之經驗分享_康竣崴"
+  },
+  {
+   "id": "86yv4Vq2yiY",
+   "title": "B04 運動藥師動起來_林子鈺"
+  },
+  {
+   "id": "o8r4XOnVvpk",
+   "title": "B03 一個打十個：生成式AI、Automation與教學及藥事作業_賴建名"
+  },
+  {
+   "id": "pexhiaWivB4",
+   "title": "B02 解碼歪樓職涯，用簡報設計闖出不平凡斜槓人生_翁紹恩"
+  },
+  {
+   "id": "iP_Dcs8j_0M",
+   "title": "20230926 Treatment of the multi drug resistant organism infection 重症照護系列課程"
+  },
+  {
+   "id": "YcXliuNYdns",
+   "title": "20230912 Digoxin final 療劑監測討論會"
+  },
+  {
+   "id": "hiGqD5inLp0",
+   "title": "20230822 Management of sepsis and septic shock 重症系列課程"
+  },
+  {
+   "id": "Sygkaz9S3MI",
+   "title": "20230808 Vancomycin 療劑監測討論會"
+  },
+  {
+   "id": "0KP-BXLKf_A",
+   "title": "20230725 Optimized antibiotic PKPD in critical care 重症照護系列課程"
+  },
+  {
+   "id": "ISqQNAkm5Ik",
+   "title": "20230614 保腎護心小學堂I"
+  },
+  {
+   "id": "WG8KukmfKl0",
+   "title": "20230614 保腎護心小學堂II"
+  },
+  {
+   "id": "7QRvcSCgoW8",
+   "title": "20230517 保腎護心小學堂II"
+  },
+  {
+   "id": "9TlWT77rSug",
+   "title": "20230517 保腎護心小學堂I"
+  },
+  {
+   "id": "stkfJxtKubo",
+   "title": "20230412 保腎護心小學堂I"
+  },
+  {
+   "id": "9FZQOqbkYug",
+   "title": "20230412 保腎護心小學堂II"
+  },
+  {
+   "id": "ZtKoTgz94og",
+   "title": "20230315 藥師多元執業發展系列課程：醫院藥品管理挑戰"
+  },
+  {
+   "id": "4QUvzX-2GqA",
+   "title": "20230308 藥師多元執業發展系列課程：藥師與資訊科技的邂逅 藥事作業從傳統走向新世代"
+  },
+  {
+   "id": "uRMh6iuVXPY",
+   "title": "20221217從A到Z線上藥學論壇I"
+  },
+  {
+   "id": "J41wYVPSlp8",
+   "title": "20221217從A到Z線上藥學論壇II"
+  },
+  {
+   "id": "n6cTzPSIyr4",
+   "title": "20221119從A到Z線上藥學論壇I"
+  },
+  {
+   "id": "x7L1N_bdcCs",
+   "title": "20221119從A到Z線上藥學論壇II"
+  },
+  {
+   "id": "fABIqZtVb9U",
+   "title": "[English] 第一名 義大醫院 你已忘記但我還記得的事"
+  },
+  {
+   "id": "EHxpm1ZXXqY",
+   "title": "第一名 義大醫院 你已忘記但我還記得的事"
+  },
+  {
+   "id": "Q0ejU9AAFL4",
+   "title": "[English] 第二名 金門醫院 用藥金仔細 雙重齊把關"
+  },
+  {
+   "id": "tntnX3Ty5Wg",
+   "title": "第二名 金門醫院 用藥金仔細 雙重齊把關"
+  },
+  {
+   "id": "12iijrYZnsM",
+   "title": "第三名 高雄長庚 世紀之疫 藥師守護您"
+  },
+  {
+   "id": "da51LAKWtPs",
+   "title": "[English] 第三名 高雄長庚 世紀之疫 藥師守護您"
+  },
+  {
+   "id": "LTjYQtgChqc",
+   "title": "20221015 從A到Z線上藥學論壇I"
+  },
+  {
+   "id": "dcfFDbmN7UQ",
+   "title": "20221015 從A到Z線上藥學論壇II"
+  },
+  {
+   "id": "BLpiJtCZtUY",
+   "title": "20220827藥物治療專科藥師訪談會"
+  },
+  {
+   "id": "ChKEOOETnWI",
+   "title": "20220924重症專科藥師訪談會II"
+  },
+  {
+   "id": "NV8LFVi31xM",
+   "title": "20220917 從A到Z線上藥學論壇I"
+  },
+  {
+   "id": "mLoCzYhDuew",
+   "title": "20220917 從A到Z線上藥學論壇II"
+  },
+  {
+   "id": "BeEcSIbYAFw",
+   "title": "20220820 從A到Z線上藥學論壇I"
+  },
+  {
+   "id": "JsX2cGaOgIQ",
+   "title": "20220820 從A到Z線上藥學論壇II"
+  },
+  {
+   "id": "QPa-PYQm4BY",
+   "title": "20220723腫瘤專科藥師訪談會"
+  },
+  {
+   "id": "Q6VI2dN9Zwo",
+   "title": "20220716從A到Z線上藥學論壇I"
+  },
+  {
+   "id": "IYj7Kucs7cM",
+   "title": "20220716從A到Z線上藥學論壇II"
+  },
+  {
+   "id": "X9pNGJxlcPU",
+   "title": "20220525 再生醫療管理藥師繼續教育訓練課程 P2S2 羅仕錡"
+  },
+  {
+   "id": "4qKJ4c_6moI",
+   "title": "20220525 再生醫療管理藥師繼續教育訓練課程 P2S5 王妤文"
+  },
+  {
+   "id": "zj-2TgukvMo",
+   "title": "20220525 再生醫療管理藥師繼續教育訓練課程 P2S6 吳昌學"
+  },
+  {
+   "id": "MJllPnChE1A",
+   "title": "20220525 再生醫療管理藥師繼續教育訓練課程 P2S4 黃織芬"
+  },
+  {
+   "id": "h9DNpv4ylYc",
+   "title": "20220525 再生醫療管理藥師繼續教育訓練課程 P2S3 李思慧"
+  },
+  {
+   "id": "K6vcDd7Q8Jc",
+   "title": "20220525 再生醫療管理藥師繼續教育訓練課程 P2S1 李奕旻"
+  },
+  {
+   "id": "1SpxfDh59KA",
+   "title": "20220524 再生醫療管理藥師繼續教育訓練課程 P1S4 鄭如軒"
+  }
+ ]
+}
