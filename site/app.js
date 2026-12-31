@@ -229,8 +229,21 @@
   $('note').onchange = renderCards;
   $('nStamp').onclick = () => {
     const n = $('note'), t = playing ? player.getCurrentTime() || 0 : 0, s = `[${fmt(t)}] `;
-    n.setRangeText(s, n.selectionStart, n.selectionEnd, 'end'); n.focus(); n.oninput();
+    n.setRangeText(s, n.selectionStart, n.selectionEnd, 'end'); n.focus({ preventScroll: true }); n.oninput(); requestAnimationFrame(keepNote);
   };
+  // 按「插入時間」時不讓筆記欄失焦，鍵盤才不會收起又彈出
+  ['nStamp', 'stamp2'].forEach(id => $(id).addEventListener('pointerdown', e => e.preventDefault()));
+  $('stamp2').onclick = () => $('nStamp').onclick();
+  // 鍵盤彈出後，把筆記欄移到固定電視的正下方
+  function keepNote() {
+    const tv = document.querySelector('.tv');
+    if (document.activeElement !== $('note') || !playing || getComputedStyle(tv).position !== 'sticky' || !matchMedia('(max-width:500px) and (max-height:479px)').matches) return;
+    const d = $('note').getBoundingClientRect().top - tv.offsetHeight - 8;
+    if (Math.abs(d) > 2) window.scrollBy(0, d);
+  }
+  window.addEventListener('resize', () => requestAnimationFrame(keepNote));
+  $('note').addEventListener('input', () => requestAnimationFrame(keepNote)); // 瀏覽器追游標時可能捲動頁面
+  $('note').addEventListener('focus', () => setTimeout(keepNote, 50));
   $('nDone').onclick = () => { update(cur.id, { d: !rec(cur.id).d }); renderNote(); renderCards(); };
   $('nCat').onchange = e => { update(cur.id, { c: e.target.value === cur.cat ? undefined : e.target.value }); renderChannels(); renderCards(); };
   $('nDl').onclick = () => download(`${cur.title.replace(/[\\/:*?"<>|\s]+/g, '_').slice(0, 60)}_筆記.md`, toMd(cur.id), MD);
