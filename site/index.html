@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube.com; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#cbc8e6">
+<meta name="robots" content="noindex">
+<title>臨床藥學會影片遙控器</title>
+<meta name="description" content="臺灣臨床藥學會 YouTube 影片分類學習面板，附逐片筆記與下載。">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="wrap">
+  <h1>臨床藥學會影片遙控器</h1>
+  <p id="lead">選一個主題就轉台，影片直接在電視裡看。</p>
+</header>
+
+<main>
+<div class="wrap deck">
+  <section class="tv" aria-label="電視">
+    <div class="screen">
+      <div id="player"></div>
+      <div id="idle">
+        <canvas id="scene" width="160" height="90" aria-hidden="true"></canvas>
+        <div class="osd"><span id="osdCh">CH 01</span><span id="osdTime"></span></div>
+        <div class="now">
+          <strong id="osdCat">搜台中</strong>
+          <span id="osdTitle" aria-live="polite">正在讀取頻道影片</span>
+          <button id="play" class="btn red" type="button" disabled>看影片</button>
+        </div>
+      </div>
+      <div id="off" hidden>電源關閉</div>
+    </div>
+    <div class="tvfoot"><i aria-hidden="true"></i><span id="status" role="status">連線中</span></div>
+  </section>
+
+  <section class="remote" aria-label="遙控器">
+    <b class="led" id="led" aria-hidden="true"></b>
+    <div class="keys">
+      <button class="btn red" id="kPower" type="button" aria-label="電源" title="電源"><svg viewBox="0 0 12 12"><path d="M5 1h2v5H5zM2 3h2v1H3v5h1v1h4V9h1V4H8V3h2v1h1v5h-1v1H9v1H3v-1H2V9H1V4h1z"/></svg></button>
+      <button class="btn pink" id="kBack" type="button" aria-label="回到上一支影片" title="回到上一支影片"><svg viewBox="0 0 12 12"><path d="M3 1h1v2h6v1h1v5h-1v1H4V8h5V5H4v2H3V6H2V5H1V3h1V2h1z"/></svg></button>
+      <button class="btn orange" id="kMute" type="button" aria-label="靜音" title="靜音" aria-pressed="false"><svg viewBox="0 0 12 12"><path d="M1 4h2V3h1V2h1V1h1v10H5v-1H4V9H3V8H1z"/><path class="wave" d="M7 4h1v4H7zM9 2h1v8H9z"/></svg></button>
+    </div>
+    <h2>學習主題</h2>
+    <div class="keys" id="channels"></div>
+    <div class="keys two">
+      <button class="btn orange" id="kPrev" type="button" aria-label="上一支" title="上一支"><svg viewBox="0 0 12 12"><path d="M5 1h2v3h4v4H7v3H5v-1H4V9H3V8H2V7H1V5h1V4h1V3h1V2h1z"/></svg></button>
+      <button class="btn orange" id="kNext" type="button" aria-label="下一支" title="下一支"><svg viewBox="0 0 12 12"><path d="M7 1H5v3H1v4h4v3h2v-1h1V9h1V8h1V7h1V5h-1V4H9V3H8V2H7z"/></svg></button>
+    </div>
+  </section>
+
+  <section class="notes" aria-labelledby="notesH">
+    <div class="row"><h2 id="notesH">筆記</h2><span id="saved" role="status"></span></div>
+    <p id="noteFor">先選一支影片。</p>
+    <div class="row tools">
+      <button class="btn blue" id="nStamp" type="button" disabled>插入時間</button>
+      <button class="btn green" id="nDone" type="button" aria-pressed="false" disabled>標記看完</button>
+      <label>主題 <select id="nCat" disabled></select></label>
+    </div>
+    <textarea id="note" rows="9" disabled aria-label="筆記內容" placeholder="重點、劑量、文獻出處、待查問題"></textarea>
+    <div id="stamps" aria-label="筆記中的時間點"></div>
+    <div class="row tools">
+      <button class="btn orange" id="nDl" type="button" disabled>下載這篇</button>
+      <button class="btn orange" id="nAll" type="button">下載全部筆記</button>
+      <button class="btn pink" id="nBackup" type="button">備份</button>
+      <button class="btn pink" id="nRestore" type="button">還原</button>
+      <input type="file" id="file" accept="application/json,.json" hidden>
+    </div>
+    <p class="fine">筆記只存在這個瀏覽器，換裝置或清除瀏覽資料前請先備份。請勿記錄病人資料；匯出時會遮罩身分證號、手機與病歷號，姓名無法自動辨識。</p>
+  </section>
+</div>
+
+<section class="list">
+  <div class="wrap">
+    <h2 id="listH">全部影片</h2>
+    <p id="listSub">點影片，直接在電視上看。</p>
+    <div class="row tools filters">
+      <input id="q" type="search" placeholder="搜尋標題或筆記" aria-label="搜尋標題或筆記">
+      <button class="btn blue" type="button" data-f="all" aria-pressed="true">全部</button>
+      <button class="btn blue" type="button" data-f="todo" aria-pressed="false">未看完</button>
+      <button class="btn blue" type="button" data-f="noted" aria-pressed="false">有筆記</button>
+    </div>
+    <div id="cards"></div>
+    <div id="empty" hidden></div>
+    <p class="fine">影片版權屬臺灣臨床藥學會，本頁僅嵌入 <a href="https://www.youtube.com/@tshp" target="_blank" rel="noopener">官方 YouTube 頻道</a>。主題依標題關鍵字自動判定，可在筆記區改正。<span id="updated"></span></p>
+    <p class="fine keysHelp">鍵盤：數字鍵選主題，左右鍵換片，Enter 播放。</p>
+  </div>
+</section>
+</main>
+<script src="classify.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
