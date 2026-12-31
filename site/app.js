@@ -86,15 +86,20 @@
   });
   ytReady.catch(() => {});
 
-  function showIdle() { playing = false; $('idle').hidden = false; $('playing').hidden = true; $('led').classList.remove('on'); renderNow(); }
+  function showIdle() { playing = false; $('idle').hidden = false; $('playing').hidden = true; document.documentElement.classList.remove('watching'); $('led').classList.remove('on'); renderNow(); }
   function play(at) {
     if (!cur) return;
     if (!playerReady) { status('播放器尚未就緒'); return; }
     power(true);
-    playing = true; $('idle').hidden = true; $('playing').textContent = cur.title; $('playing').hidden = false; $('led').classList.add('on');
+    playing = true; $('idle').hidden = true; $('playingTitle').textContent = cur.title; document.documentElement.classList.add('watching'); $('playing').hidden = false; $('led').classList.add('on');
     player.loadVideoById({ videoId: cur.id, startSeconds: at || 0 });
     if (muted) player.mute();
     status('載入中');
+  }
+  function showTv() { // 手機版播放時電視已固定在上方，不必捲動，保留清單位置
+    const tv = document.querySelector('.tv');
+    if (playing && getComputedStyle(tv).position === 'sticky') return;
+    tv.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
   }
   function stop() { if (playerReady && playing) player.stopVideo(); showIdle(); }
   function power(on) {
@@ -164,7 +169,7 @@
     $('stamps').replaceChildren(...set.map(t => {
       const b = document.createElement('button'); b.type = 'button'; b.textContent = t.slice(1, -1);
       b.setAttribute('aria-label', '跳到 ' + b.textContent);
-      b.onclick = () => { play(secs(b.textContent)); document.querySelector('.tv').scrollIntoView({ block: 'nearest' }); };
+      b.onclick = () => { play(secs(b.textContent)); showTv(); };
       return b;
     }));
   }
@@ -189,7 +194,7 @@
       s.textContent = v.title;
       m.textContent = [cat.name, v.ser, v.date, v.duration && fmt(v.duration), r.d && '已看完', (r.n || '').trim() && '有筆記'].filter(Boolean).join('・');
       s.append(m); b.append(no, s);
-      b.onclick = () => { select(v, true); document.querySelector('.tv').scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
+      b.onclick = () => { select(v, true); showTv(); };
       return b;
     }));
     const box = $('empty'); box.hidden = !videos.length || l.length > 0; if (!box.hidden) box.textContent = '沒有符合的影片，換個關鍵字或主題。';
@@ -214,6 +219,7 @@
 
   /* ---------- 事件 ---------- */
   $('nCat').replaceChildren(...CATS.filter(c => c.id !== 'all').map(c => new Option(c.name, c.id)));
+  $('stop').onclick = () => { stop(); status('待機中'); };
   $('play').onclick = () => play();
   $('kPower').onclick = () => power(!powered);
   $('kBack').onclick = () => { const v = videos.find(x => x.id === history.pop()); if (v) select(v, playing, false); };
